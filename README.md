@@ -1,4 +1,4 @@
-[![A turtle checks its phone while a cat sleeps on the keyboard. Across the lake, a radio dish points toward a satellite in orbit.](./night.png)](https://farmaan.dev/)
+[![A turtle checks its phone as a cat sleeps on the keyboard overlooking a mountain lake at sunset.](./sunset.png)](https://farmaan.dev/)
 
 ### Hiee, I’m Farmaan.
 
